@@ -1,0 +1,47 @@
+{
+  "schema": "guth.apple_application_manifest.v0_1",
+  "manifestId": "guth-notebook-v0_1-candidate",
+  "state": "SOURCE_LINKED_CANDIDATE_NOT_ADOPTED",
+  "authority": "NONE",
+  "logicalAppId": "notebook",
+  "source": {
+    "canonicalMacPath": "~/Developer/GuthAppleFamily/GuthNotebook",
+    "writer": "Tim",
+    "writerRule": "sole writer while the current Notebook task is active"
+  },
+  "platformTargets": ["iOS", "iPadOS", "macOS-candidate"],
+  "bundle": {
+    "state": "UNRESOLVED",
+    "hostCandidates": ["bundle-candidate:guth-mobile-host", "bundle-candidate:guth-hub-macos"],
+    "actualBundleId": null,
+    "distribution": "UNRESOLVED"
+  },
+  "pages": ["Today", "Notes", "Lists", "To-dos", "Paper"],
+  "systemSurfaces": ["Pointguard sheet", "expandable surface index", "Docs blueprint", "Agent/System blueprint"],
+  "shellCandidate": ["continuous parchment root", "fixed native Liquid Glass destinations", "separate Pointguard glyph", "drawer moves beneath fixed root controls", "keyboard covers global controls"],
+  "actionCandidateIds": ["notebook.new_note", "notebook.scan", "notebook.start_session", "notebook.append_agent_log", "notebook.open_field_guide"],
+  "actionState": "MAPPED_HELD_NOT_ADMITTED",
+  "appIntents": "UNQUALIFIED",
+  "appShortcuts": "UNQUALIFIED_AND_BUNDLE_BUDGET_HELD",
+  "entitlements": [],
+  "permissions": [],
+  "widgets": ["Quick Capture candidate", "Active Page candidate", "Work Session candidate", "Focus Control candidate"],
+  "goldenState": "NOT_FROZEN",
+  "sourceRefs": [
+    {
+      "path": "~/Guth\\System\\Registry\\PortableAgents\\v0_2\\registry\\apps.v0_2.json",
+      "sha256": "2aa9b9a5fa2133e3a8c44198ba675edae5c9186c51681fc6e7c1b2efd6693492",
+      "appId": "notebook"
+    },
+    {
+      "path": "~/Guth\\System\\Registry\\PortableAgents\\v0_2\\registry\\actions.0001.v0_2.json",
+      "sha256": "70a4a19e0673adf3f1061fc6d167a105d30a2aca11801b16445cd22345d264a9",
+      "appId": "notebook"
+    },
+    {
+      "source": "Tim courier outbox",
+      "sha256": "88da6928403a576693a5d7b330e5588f685fb4c5d31903fac9d7169cb6369896",
+      "status": "SOURCE_ASSERTED_NOT_GOLDEN"
+    }
+  ]
+}

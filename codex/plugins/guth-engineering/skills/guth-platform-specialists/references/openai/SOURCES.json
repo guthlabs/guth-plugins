@@ -1,0 +1,208 @@
+{
+  "schema": "guth.openai_plugin_sources.v1",
+  "retrieved_at_utc": "2026-09-11T12:47:13.5391707Z",
+  "method": "Fresh official-domain search followed by direct fetch of each cited page's Markdown representation. SHA-256 is over the UTF-8 bytes returned by the direct fetch.",
+  "allowed_domains": [
+    "developers.openai.com",
+    "learn.chatgpt.com"
+  ],
+  "sources": [
+    {
+      "id": "plugin_architecture",
+      "url": "https://developers.openai.com/plugins/concepts/plugins",
+      "fetched_url": "https://developers.openai.com/plugins/concepts/plugins.md",
+      "status": 200,
+      "sha256": "b8ca89ae0b30c18dd3434063913dd6e5818e9f527c5b924b95a50b51239bf5ef",
+      "last_modified": "Fri, 11 Sep 2026 12:25:45 GMT",
+      "claims": [
+        "Plugins can combine skills, MCP tools, and optional UI.",
+        "MCP servers own schemas, authentication/authorization requirements, actions, results, and optional UI resources.",
+        "UI should remain optional to headless tool completion."
+      ]
+    },
+    {
+      "id": "skills",
+      "url": "https://developers.openai.com/plugins/concepts/skills",
+      "fetched_url": "https://developers.openai.com/plugins/concepts/skills.md",
+      "status": 200,
+      "sha256": "74bc35163f6908528a3b07f2909ecadcd1731203362d72fe59cad56c0d1920c3",
+      "last_modified": "Fri, 11 Sep 2026 12:32:22 GMT",
+      "claims": [
+        "Skill metadata is considered first; full instructions load on request match or direct invocation.",
+        "Skills provide workflow guidance while MCP supplies live data, authentication, authorization, and controlled actions."
+      ]
+    },
+    {
+      "id": "package_plugin",
+      "url": "https://developers.openai.com/plugins/build/plugins",
+      "fetched_url": "https://developers.openai.com/plugins/build/plugins.md",
+      "status": 200,
+      "sha256": "5a339e3524080ab42d07e4a1eacf2449c53823deaf2b43f852eb6ebcc70ad77b",
+      "last_modified": "Fri, 11 Sep 2026 12:14:55 GMT",
+      "claims": [
+        "Portable plugins use a root plugin.json, optional skills/, and mcp.json; .codex-plugin/plugin.json remains a compatibility fallback.",
+        "Portable remote MCP entries declare type streamable-http and a URL.",
+        "A developer MCP registration produces a plugin_asdk_app identifier but remains separate from public publication.",
+        "Local/repository marketplaces are separate from the universal public directory."
+      ]
+    },
+    {
+      "id": "build_mcp",
+      "url": "https://developers.openai.com/plugins/build/mcp-server",
+      "fetched_url": "https://developers.openai.com/plugins/build/mcp-server.md",
+      "status": 200,
+      "sha256": "fa210b1bf78613105450f905a6db569d7055868216430de00aafefab5e786d3b",
+      "last_modified": "Fri, 11 Sep 2026 12:15:58 GMT",
+      "claims": [
+        "Public submission requires stable public HTTPS Streamable HTTP, typically at /mcp.",
+        "Secure MCP Tunnel is for development and does not satisfy public hosting.",
+        "Tool annotations include readOnlyHint, openWorldHint, and destructiveHint.",
+        "Company knowledge compatibility uses standard read-only search and fetch."
+      ]
+    },
+    {
+      "id": "chatgpt_ui",
+      "url": "https://developers.openai.com/plugins/build/chatgpt-ui",
+      "fetched_url": "https://developers.openai.com/plugins/build/chatgpt-ui.md",
+      "status": 200,
+      "sha256": "2dcc3b5a9927a879670394cb755ea1e667f59baba344702f35fd655e66a690d9",
+      "last_modified": "Fri, 11 Sep 2026 12:15:58 GMT",
+      "claims": [
+        "New UI should use MCP Apps: _meta.ui.resourceUri and ui/* JSON-RPC over postMessage.",
+        "UI resources use text/html;profile=mcp-app.",
+        "Data tools and render tools should be separated where appropriate.",
+        "CSP declares exact connect, resource, and optional frame domains; nested frames are blocked by default.",
+        "window.openai extensions should be capability-detected; durable state belongs on the server."
+      ]
+    },
+    {
+      "id": "plugin_ui_reference",
+      "url": "https://developers.openai.com/plugins/reference",
+      "fetched_url": "https://developers.openai.com/plugins/reference.md",
+      "status": 200,
+      "sha256": "c4dc9798643f9c27e424a871b36dfabacbdee30b507878064e9311cad709d301",
+      "last_modified": "Fri, 11 Sep 2026 12:23:21 GMT",
+      "claims": [
+        "Tool structuredContent must match outputSchema and is visible to the model and component.",
+        "Tool result _meta is delivered to the component and hidden from the model.",
+        "Tool annotations influence host framing but do not replace server authorization.",
+        "A submitted UI requires a unique _meta.ui.domain and explicit CSP.",
+        "OAuth challenges use _meta[mcp/www_authenticate]."
+      ]
+    },
+    {
+      "id": "authentication",
+      "url": "https://developers.openai.com/plugins/build/auth",
+      "fetched_url": "https://developers.openai.com/plugins/build/auth.md",
+      "status": 200,
+      "sha256": "8ac6a2420c13e0ee8ca9dfc86ea058d06d61ce902127003e3ded848a944506d7",
+      "last_modified": "Fri, 11 Sep 2026 12:17:07 GMT",
+      "claims": [
+        "Private data and write actions should use MCP-compatible OAuth 2.1.",
+        "ChatGPT and Codex support CIMD, DCR/predefined clients, and authorization code with S256 PKCE.",
+        "The resource server must validate token signature, issuer, audience, time, replay considerations, and scopes on every request.",
+        "Protected-resource metadata, per-tool securitySchemes, and a runtime challenge are all required to trigger tool-level linking UI.",
+        "OpenAI mTLS identifies the MCP client and does not replace end-user OAuth."
+      ]
+    },
+    {
+      "id": "connect_and_test",
+      "url": "https://developers.openai.com/plugins/deploy/connect-chatgpt",
+      "fetched_url": "https://developers.openai.com/plugins/deploy/connect-chatgpt.md",
+      "status": 200,
+      "sha256": "11694ac732e312c06b92c8a29bc9cd4796bcbe075f890b5a3b50fe284fdca4ca",
+      "last_modified": "Fri, 11 Sep 2026 12:16:56 GMT",
+      "claims": [
+        "Test MCP independently in Inspector and developer mode before testing the packaged plugin.",
+        "Evaluation sets should cover direct, indirect, follow-up, auth/write, and unsupported requests.",
+        "After metadata changes, refresh the developer connection and start a new conversation.",
+        "Developer-mode availability may depend on account and workspace policy."
+      ]
+    },
+    {
+      "id": "submission",
+      "url": "https://developers.openai.com/plugins/deploy/submission",
+      "fetched_url": "https://developers.openai.com/plugins/deploy/submission.md",
+      "status": 200,
+      "sha256": "bb20ea2fc144c909e873b3c2ba0d00ab11b1323fa0775960678bbab7dfadbd70",
+      "last_modified": "Fri, 11 Sep 2026 12:46:53 GMT",
+      "claims": [
+        "Remote MCP-only and skills-plus-MCP plugins use the With MCP submission type.",
+        "Submitters need Apps Management Write plus verified publisher identity in the owning organization/project.",
+        "Submission requires production URL/domain proof, listing/policy/auth materials, annotations, prompts, at least five positive and three negative cases, availability, and release notes.",
+        "MCP-imported skills are submission-time snapshots and require re-scan/new version to update.",
+        "Approval precedes developer-controlled publication into the shared directory."
+      ]
+    },
+    {
+      "id": "mcp_review_versions",
+      "url": "https://developers.openai.com/plugins/deploy/app-review",
+      "fetched_url": "https://developers.openai.com/plugins/deploy/app-review.md",
+      "status": 200,
+      "sha256": "7af6c0d2394f9db8ecb84a145190d098131ed06f72ca2412cd823f3f91832fdf",
+      "last_modified": "Fri, 11 Sep 2026 12:46:53 GMT",
+      "claims": [
+        "Scan Tools stores tool/server/UI metadata in a submission snapshot.",
+        "Published metadata changes require another scan/review/publish cycle.",
+        "Compatible live tool-result/business-data changes can ship independently.",
+        "Same-URI compatible UI content can change live but may remain cached for up to one hour.",
+        "An MCP origin change requires a new plugin."
+      ]
+    },
+    {
+      "id": "plugin_guidelines",
+      "url": "https://developers.openai.com/plugins/app-guidelines",
+      "fetched_url": "https://developers.openai.com/plugins/app-guidelines.md",
+      "status": 200,
+      "sha256": "fb7c99a1e369ad1284d87602d1d01ba82adc9863cb980dbc3e528bc890315e0e",
+      "last_modified": "Fri, 11 Sep 2026 12:46:53 GMT",
+      "claims": [
+        "Tools must use accurate read/write/destructive/open-world annotations and minimal purpose-bound inputs and results.",
+        "UI subframes require frameDomains, receive extra manual review, and are often not approved for broad distribution.",
+        "Authenticated submissions need transparent minimal permissions and reviewer-ready demo credentials.",
+        "Previously approved plugins remain subject to evolving policy and may be removed if later noncompliant."
+      ]
+    },
+    {
+      "id": "mcp_search_fetch",
+      "url": "https://developers.openai.com/api/docs/mcp",
+      "fetched_url": "https://developers.openai.com/api/docs/mcp.md",
+      "status": 200,
+      "sha256": "0f7bb303c228c5dcb4382571242e98cfe1cffec60c516df94713db354b1445a3",
+      "last_modified": "Fri, 11 Sep 2026 12:39:52 GMT",
+      "claims": [
+        "search takes one query and returns results with id, title, and canonical URL.",
+        "fetch takes an ID and returns id, title, full text, URL, and optional metadata.",
+        "Return the object in structuredContent and as JSON text in content for compatibility.",
+        "ChatGPT creates citation metadata only for non-empty usable URLs."
+      ]
+    },
+    {
+      "id": "chatgpt_plugins",
+      "url": "https://learn.chatgpt.com/docs/plugins",
+      "fetched_url": "https://learn.chatgpt.com/docs/plugins.md",
+      "status": 200,
+      "sha256": "edfc5dfe4e2fbd6b0d00ab30bda96241f6ca81f9a96141c2a340ec46e962446a",
+      "last_modified": null,
+      "claims": [
+        "Public plugins are shared across supported ChatGPT and Codex surfaces, with surface-specific limitations.",
+        "The Codex IDE extension does not support plugins.",
+        "Codex CLI requires a new session after installation.",
+        "Users can invoke a plugin or bundled skill explicitly with the supported interface syntax."
+      ]
+    },
+    {
+      "id": "skills_and_plugins",
+      "url": "https://learn.chatgpt.com/docs/skills-and-plugins",
+      "fetched_url": "https://learn.chatgpt.com/docs/skills-and-plugins.md",
+      "status": 200,
+      "sha256": "0f7fce2bfffc5ac5efe782f3ae936aa19eb9eb2cc227f352d18e2b8b4446766e",
+      "last_modified": null,
+      "claims": [
+        "ChatGPT and Codex may choose an enabled skill when a request matches, or the user may select it explicitly.",
+        "Skill authors should test and refine realistic requests when results omit steps or drift from the intended format.",
+        "Plugins combine reusable instructions with connected tools and services."
+      ]
+    }
+  ]
+}

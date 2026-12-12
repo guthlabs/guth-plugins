@@ -1,0 +1,48 @@
+{
+  "name": "guth-fleet",
+  "version": "0.6.3",
+  "description": "Guth account, agent cards, Notebook, handoff, delegation, Courier, FleetMail, and approvals.",
+  "author": {
+    "name": "Guth Labs"
+  },
+  "repository": "https://github.com/guthlabs/guth-plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "onboardingSkill": "./skills/guth-handoff/SKILL.md",
+  "interface": {
+    "displayName": "Guth Fleet",
+    "shortDescription": "Guth account, agent cards, Notebook, handoff, delegation, Courier, FleetMail, and approvals.",
+    "longDescription": "Guth account, agent cards, Notebook, handoff, delegation, Courier, FleetMail, and approvals.",
+    "developerName": "Guth Labs",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://guthlabs.ai",
+    "privacyPolicyURL": "https://guthlabs.ai/docs/privacy-and-security/",
+    "termsOfServiceURL": "https://guthlabs.ai/terms",
+    "brandColor": "#153C29"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/guth-handoff/SKILL.md",
+      "interface": {
+        "displayName": "Guth Fleet",
+        "shortDescription": "Guth account, agent cards, Notebook, handoff, delegation, Courier, FleetMail, and approvals.",
+        "longDescription": "Guth account, agent cards, Notebook, handoff, delegation, Courier, FleetMail, and approvals.",
+        "developerName": "Guth Labs",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://guthlabs.ai",
+        "privacyPolicyURL": "https://guthlabs.ai/docs/privacy-and-security/",
+        "termsOfServiceURL": "https://guthlabs.ai/terms",
+        "brandColor": "#153C29"
+      }
+    }
+  }
+}

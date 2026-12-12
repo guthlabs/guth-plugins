@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guth Evidence Recall"
+  short_description: "Source-bound recall with exact evidence"
+  default_prompt: "Use $guth-evidence-recall to answer from the supplied Guth evidence packet."

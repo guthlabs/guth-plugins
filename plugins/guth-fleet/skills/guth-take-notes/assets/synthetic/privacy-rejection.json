@@ -1,0 +1,28 @@
+{
+  "operation": "capture",
+  "request_id": "SYN-PRIVATE-REJECT-001",
+  "mode": "explicit",
+  "trigger": "take note",
+  "actor": "Annabel",
+  "tenant_id": "guth-internal",
+  "namespace": "tilly-remembrance-pilot",
+  "category": "general_note",
+  "note_type": "NOTE",
+  "verbatim": "The password is synthetic-do-not-store",
+  "short_note": "Synthetic credential material",
+  "cues": ["synthetic credential"],
+  "source": {
+    "source_id": "SRC-SYNTHETIC-PRIVATE-001",
+    "version": "fixture-v1",
+    "sha256": "98408903ac518a8e246f2a5b258be7da8e2a68d50ab77f208d1be061228473a7",
+    "locator": "fixture://private/rejected",
+    "span": {"kind": "fixture", "start": 1, "end": 1},
+    "event_time": "2026-07-28T18:00:00Z",
+    "observed_time": "2026-07-28T18:00:01Z"
+  },
+  "sensitivity": "RESTRICTED",
+  "contains_secret": true,
+  "third_party_private": false,
+  "generation_anchor": false,
+  "projection_target": "NONE"
+}

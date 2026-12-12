@@ -1,0 +1,11 @@
+interface:
+  display_name: "Guth Noticeboard"
+  short_description: "Authenticated Guth workflow"
+  default_prompt: "Review the requested Guth Noticeboard item."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "guth-fleet"
+      description: "Authenticated Guth Fleet data and typed actions"
+      transport: "streamable_http"
+      url: "https://fleet-mcp.guthlabs.ai/mcp"

@@ -1,0 +1,48 @@
+{
+  "schema": "guth.apple_corpus_router.v0_1",
+  "state": "PROPOSED_HELD",
+  "authority": "NONE",
+  "routes": [
+    {
+      "routeId": "apple-official-docs",
+      "questions": ["API contract", "availability", "entitlement", "privacy", "App Review"],
+      "sourceClasses": ["Apple Developer Documentation", "Human Interface Guidelines"],
+      "localRoot": null,
+      "retrieval": "exact topic and platform only",
+      "state": "LOCATOR_REQUIRED"
+    },
+    {
+      "routeId": "apple-wwdc",
+      "questions": ["recommended architecture", "new framework behavior", "design rationale"],
+      "sourceClasses": ["WWDC transcript", "WWDC sample code"],
+      "localRoot": null,
+      "retrieval": "session and relevant section, not whole-corpus injection",
+      "state": "LOCATOR_REQUIRED"
+    },
+    {
+      "routeId": "apple-downloaded-samples",
+      "questions": ["working API composition", "project settings", "platform implementation"],
+      "sourceClasses": ["downloaded Apple sample"],
+      "localRoot": null,
+      "retrieval": "manifested sample selected by API question",
+      "state": "85_ZIP_CUSTODY_REPORTED_MANIFEST_REQUIRED"
+    },
+    {
+      "routeId": "guth-portable-actions",
+      "questions": ["logical app", "action owner", "App Intent hold", "bundle hold"],
+      "sourceClasses": ["Guth typed registry"],
+      "localRoot": "~/Guth\\System\\Registry\\PortableAgents\\v0_2",
+      "retrieval": "exact app/action record",
+      "state": "VALIDATED_HELD_NOT_ACTIVE"
+    },
+    {
+      "routeId": "guth-golden-examples",
+      "questions": ["shell", "layering", "safe area", "glass", "index hood", "document surface"],
+      "sourceClasses": ["frozen source", "test receipt", "device screenshot"],
+      "localRoot": null,
+      "retrieval": "one approved pattern and its regression receipt",
+      "state": "NOTEBOOK_AND_MACOS_GOLDENS_NOT_FROZEN"
+    }
+  ],
+  "rule": "A route becomes usable only after its exact locator, custody, and source class are recorded. Provider output and broad ZIP ingestion remain denied."
+}

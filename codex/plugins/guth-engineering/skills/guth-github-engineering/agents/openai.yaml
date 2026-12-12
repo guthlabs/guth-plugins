@@ -1,0 +1,6 @@
+interface:
+  display_name: "Guth GitHub Engineering"
+  short_description: "Reviewable GitHub engineering handoffs"
+  default_prompt: "Use $guth-github-engineering to prepare a reviewable repository handoff and PR contract."
+policy:
+  allow_implicit_invocation: true

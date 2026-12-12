@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guth model routing"
+  short_description: "Delegate suitable work and review its results"
+  default_prompt: "Use $guth-model-routing to split this work across suitable smaller-model specialists."

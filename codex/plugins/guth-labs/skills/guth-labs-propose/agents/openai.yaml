@@ -1,0 +1,4 @@
+interface:
+  display_name: "Propose to Labs"
+  short_description: "Submit agent improvement experiments to Labs"
+  default_prompt: "Use $guth-labs-propose to turn this situation into a testable improvement proposal and send it through the configured Labs intake."

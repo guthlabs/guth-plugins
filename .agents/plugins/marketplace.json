@@ -1,0 +1,56 @@
+{
+  "name": "guth",
+  "interface": {
+    "displayName": "Guth Labs"
+  },
+  "plugins": [
+    {
+      "name": "guth-fleet",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/guth-fleet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "interface": {
+        "displayName": "Guth Fleet",
+        "shortDescription": "Guth account, agent cards, Notebook, handoff, delegation, Courier, FleetMail, and approvals."
+      }
+    },
+    {
+      "name": "guth-engineering",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/guth-engineering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "interface": {
+        "displayName": "Guth Engineering",
+        "shortDescription": "Guth code, Cloudflare, GitHub, Apple app building, security, and deployment engineering."
+      }
+    },
+    {
+      "name": "guth-labs",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/guth-labs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "interface": {
+        "displayName": "Guth Labs",
+        "shortDescription": "Guth Labs instruments, experiments, research logging, LoRA, and local models."
+      }
+    }
+  ]
+}

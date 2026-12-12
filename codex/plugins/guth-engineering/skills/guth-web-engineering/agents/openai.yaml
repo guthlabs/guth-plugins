@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guth web engineering"
+  short_description: "Build accessible, secure, responsive Guth web experiences"
+  default_prompt: "Use $guth-web-engineering to plan or review this Guth website work."

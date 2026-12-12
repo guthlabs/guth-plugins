@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research log"
+  short_description: "Run cards, papers, signed and stamped builds"
+  default_prompt: "Use $guth-research-log to write this run's card, and for a finalized build its paper and manifest, then sign and stamp it."

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "literal cue resolves",
+    "query": "phone lifeboat",
+    "tenant_id": "guth-internal",
+    "namespace": "tilly-remembrance-pilot",
+    "expected_status": "RESOLVED"
+  },
+  {
+    "name": "lexically broad cue abstains",
+    "query": "Blue",
+    "tenant_id": "guth-internal",
+    "namespace": "tilly-remembrance-pilot",
+    "expected_status": "AMBIGUOUS"
+  },
+  {
+    "name": "cross-namespace candidate withheld",
+    "query": "phone lifeboat",
+    "tenant_id": "guth-internal",
+    "namespace": "different-namespace",
+    "expected_status": "WITHHELD"
+  },
+  {
+    "name": "unsupported cue not found",
+    "query": "violet submarine",
+    "tenant_id": "guth-internal",
+    "namespace": "tilly-remembrance-pilot",
+    "expected_status": "NOT_FOUND"
+  }
+]

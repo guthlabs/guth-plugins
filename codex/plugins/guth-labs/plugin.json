@@ -1,0 +1,47 @@
+{
+  "name": "guth-labs",
+  "version": "0.6.3",
+  "description": "Guth Labs instruments, experiments, research logging, LoRA, and local models.",
+  "author": {
+    "name": "Guth Labs"
+  },
+  "repository": "https://github.com/guthlabs/guth-plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "onboardingSkill": "./skills/guth-labs-propose/SKILL.md",
+  "interface": {
+    "displayName": "Guth Labs",
+    "shortDescription": "Guth Labs instruments, experiments, research logging, LoRA, and local models.",
+    "longDescription": "Guth Labs instruments, experiments, research logging, LoRA, and local models.",
+    "developerName": "Guth Labs",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://guthlabs.ai",
+    "privacyPolicyURL": "https://guthlabs.ai/docs/privacy-and-security/",
+    "termsOfServiceURL": "https://guthlabs.ai/terms",
+    "brandColor": "#153C29"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/guth-labs-propose/SKILL.md",
+      "interface": {
+        "displayName": "Guth Labs",
+        "shortDescription": "Guth Labs instruments, experiments, research logging, LoRA, and local models.",
+        "longDescription": "Guth Labs instruments, experiments, research logging, LoRA, and local models.",
+        "developerName": "Guth Labs",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://guthlabs.ai",
+        "privacyPolicyURL": "https://guthlabs.ai/docs/privacy-and-security/",
+        "termsOfServiceURL": "https://guthlabs.ai/terms",
+        "brandColor": "#153C29"
+      }
+    }
+  }
+}

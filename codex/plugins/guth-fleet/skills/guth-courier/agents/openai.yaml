@@ -1,0 +1,11 @@
+interface:
+  display_name: "Guth Courier"
+  short_description: "Authenticated Guth workflow"
+  default_prompt: "Check my Guth Courier inbox or prepare the message I requested."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "guth-fleet"
+      description: "Authenticated Guth Fleet data and typed actions"
+      transport: "streamable_http"
+      url: "https://fleet-mcp.guthlabs.ai/mcp"

@@ -1,0 +1,61 @@
+{
+  "note": "Byte-identical copies of Tilly's tilly-experiment-log files (her originals are unchanged). If a hash here stops matching her source, re-copy and re-hash.",
+  "copied": "Stan, 2026-11-24",
+  "files": [
+    {
+      "path": "references/build-lineage.md",
+      "source": "upstream:tilly-experiment-log/references/build-lineage.md",
+      "sha256": "1f135579860c7d1d8b41c831f2dd4062288f4351cdea156ca4be508b65f46821"
+    },
+    {
+      "path": "references/paper-template.md",
+      "source": "upstream:tilly-experiment-log/references/paper-template.md",
+      "sha256": "a4fea2883724e785501e13d5ca71d61621dada65149de78029a98a7fa728e09d"
+    },
+    {
+      "path": "references/run-card-schema.md",
+      "source": "upstream:labs-root/research-journal/CARD-SCHEMA.md",
+      "sha256": "f98b7958eec141d632a66042df917bec4e1f3164236572b3ac2aec602e03be48"
+    },
+    {
+      "path": "scripts/campaign_enrichment.py",
+      "source": "upstream:tilly-experiment-log/scripts/campaign_enrichment.py",
+      "sha256": "cff9a12d0426c02bff935adb80bb72107f8b431d2ebc979f9727c5161c8736c6"
+    },
+    {
+      "path": "scripts/card_figures.py",
+      "source": "upstream:tilly-experiment-log/scripts/card_figures.py",
+      "sha256": "ad7ed28528dc85162b47e7f97d025c65dae0ebe6212ccd935d74eef380bb9855"
+    },
+    {
+      "path": "scripts/card_markdown.py",
+      "source": "upstream:tilly-experiment-log/scripts/card_markdown.py",
+      "sha256": "59c8e2345604bdabb25d1ef93b806e1004b3b48d6c829cc01538c68a1def19e2"
+    },
+    {
+      "path": "scripts/compile_paper.py",
+      "source": "upstream:tilly-experiment-log/scripts/compile_paper.py",
+      "sha256": "af8a3c7b4ee828389e10df2c2f68d436e9cfa8ffb46dcbda40ec879ee36dacce"
+    },
+    {
+      "path": "scripts/coverage_report.py",
+      "source": "upstream:tilly-experiment-log/scripts/coverage_report.py",
+      "sha256": "062886115dcd69c3e3292199c0cc123a7c8dcd39532b8b86ebb9d9fd51ce447f"
+    },
+    {
+      "path": "scripts/journal.py",
+      "source": "upstream:tilly-experiment-log/scripts/journal.py",
+      "sha256": "0db3b3da99eeef4df59062bbf9a5f3120d90a73a2e220604690bf802517a7e72"
+    },
+    {
+      "path": "scripts/run_card.py",
+      "source": "upstream:tilly-experiment-log/scripts/run_card.py",
+      "sha256": "b49b95823f97f9182c24c7aa91a5ce9ea7db92c40a7252716d002b776c075d74"
+    },
+    {
+      "path": "scripts/run_context.py",
+      "source": "upstream:tilly-experiment-log/scripts/run_context.py",
+      "sha256": "5dec4c5971bd189dd28bcba82e52f24865bc1e07d1ad91ebc0b9af1a39f3a521"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "guth-engineering",
+  "version": "0.6.3",
+  "description": "Guth code, Cloudflare, GitHub, Apple app building, security, and deployment engineering.",
+  "author": {
+    "name": "Guth Labs"
+  },
+  "repository": "https://github.com/guthlabs/guth-plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "onboardingSkill": "./skills/guth-agent-security/SKILL.md",
+  "interface": {
+    "displayName": "Guth Engineering",
+    "shortDescription": "Guth code, Cloudflare, GitHub, Apple app building, security, and deployment engineering.",
+    "longDescription": "Guth code, Cloudflare, GitHub, Apple app building, security, and deployment engineering.",
+    "developerName": "Guth Labs",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://guthlabs.ai",
+    "privacyPolicyURL": "https://guthlabs.ai/docs/privacy-and-security/",
+    "termsOfServiceURL": "https://guthlabs.ai/terms",
+    "brandColor": "#153C29"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Guth Agent Security"
+  short_description: "Defensive app and agent security reviews"
+  default_prompt: "Use $guth-agent-security to review an agent workflow's identity and tool security boundaries."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Guth Take Notes"
+  short_description: "Bank ideas with a small research scout"
+  default_prompt: "Use $guth-take-notes to bank this as a source-linked candidate and add a small provisional research card for later review when useful."
+
+policy:
+  allow_implicit_invocation: true

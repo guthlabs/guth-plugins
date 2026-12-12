@@ -1,0 +1,7 @@
+interface:
+  display_name: "Guth Cloudflare Engineering"
+  short_description: "Operate Guth services on Cloudflare safely"
+  default_prompt: "Use $guth-cloudflare-engineering-handbook to review this Cloudflare change against current provider guidance and Guth deployment evidence."
+
+policy:
+  allow_implicit_invocation: true

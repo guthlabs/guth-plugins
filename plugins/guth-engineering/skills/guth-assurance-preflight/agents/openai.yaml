@@ -1,0 +1,7 @@
+interface:
+  display_name: "Guth Assurance Preflight"
+  short_description: "Risk-tiered checks and recorded brainstorms"
+  default_prompt: "Use $guth-assurance-preflight to assess this important task, run the recorded brainstorm panel when triggered, and hold effects until the evidence and authority gates pass."
+
+policy:
+  allow_implicit_invocation: true

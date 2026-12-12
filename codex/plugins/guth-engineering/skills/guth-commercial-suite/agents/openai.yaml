@@ -1,0 +1,5 @@
+interface:
+  display_name: "Guth Commercial Suite"
+  short_description: "Run the practiced draft-only Guth growth team"
+  brand_color: "#B89252"
+  default_prompt: "Use $guth-commercial-suite to turn Guth approved evidence into a source-backed market plan, prospect research, outreach drafts, and a founder approval queue."

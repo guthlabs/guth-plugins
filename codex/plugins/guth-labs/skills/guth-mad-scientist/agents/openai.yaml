@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guth Mad Scientist"
+  short_description: "Run high-volume curiosity and failure experiments"
+  default_prompt: "Use $guth-mad-scientist to explore this problem with high-volume discovery, repetition, and measured pivots."

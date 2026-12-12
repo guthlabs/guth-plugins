@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guth generative UI"
+  short_description: "Design trusted UI across web, MCP, and native hosts"
+  default_prompt: "Use $guth-generative-ui to design a safe, testable interface for this Guth workflow."

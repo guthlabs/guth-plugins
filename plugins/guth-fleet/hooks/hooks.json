@@ -1,0 +1,43 @@
+{
+  "description": "Guth boot layer: identity card + short catch-up at session start (capped at 2,500 tokens); one small synchronous receipt per tool call; redacted transcript, work book and recall ingest after every turn. Never blocks.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_ROOT}/boot/guth_boot.py\" hook-start",
+            "timeout": 15,
+            "additionalContextLimit": 2500,
+            "statusMessage": "Loading your Guth agent card and catch-up"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_ROOT}/boot/guth_boot.py\" hook-receipt",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_ROOT}/boot/guth_boot.py\" hook-stop",
+            "timeout": 60,
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

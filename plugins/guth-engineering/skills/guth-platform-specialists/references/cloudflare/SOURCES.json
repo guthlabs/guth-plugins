@@ -1,0 +1,329 @@
+{
+  "schema": "guth.research.sources.v1",
+  "topic": "Cloudflare-hosted MCP and schema-first generative UI",
+  "researched_at": "2026-09-11",
+  "timezone": "America/Los_Angeles",
+  "source_policy": "Current official Cloudflare documentation and Cloudflare-owned repositories are primary for Cloudflare claims. Official MCP Apps sources are primary for the MCP Apps extension. A2UI is included only as a non-Cloudflare alternative. Exact package versions are time-bound and must be rechecked before implementation.",
+  "sources": [
+    {
+      "id": "CF-AGENTS-OVERVIEW",
+      "publisher": "Cloudflare",
+      "title": "Build Agents on Cloudflare",
+      "url": "https://developers.cloudflare.com/agents/",
+      "last_updated": "2026-06-24",
+      "accessed": "2026-09-11",
+      "claims": [
+        "The Agents SDK runtime provides durable identity, state, connections, scheduling, and recovery.",
+        "The official starter includes streaming chat, server- and client-side tools, approvals, and scheduling.",
+        "Agents may use different model providers; the server controls the model integration."
+      ]
+    },
+    {
+      "id": "CF-TOOLS",
+      "publisher": "Cloudflare",
+      "title": "Tools",
+      "url": "https://developers.cloudflare.com/agents/concepts/tools/",
+      "last_updated": "2026-06-24",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Tool interface, execution location, and tool source are independent design choices.",
+        "Direct tools are appropriate for a small known set; Code Mode is for composition, dependent calls, filtering, branching, or discovery.",
+        "Approval and authorization remain independent of where or how a tool executes."
+      ]
+    },
+    {
+      "id": "CF-CHAT",
+      "publisher": "Cloudflare",
+      "title": "Chat agents",
+      "url": "https://developers.cloudflare.com/agents/communication-channels/chat/chat-agents/",
+      "last_updated": "2026-08-20",
+      "accessed": "2026-09-11",
+      "claims": [
+        "@cloudflare/ai-chat exposes AIChatAgent and useAgentChat.",
+        "Typed data parts can carry structured JSON for UI rendering and are persisted unless marked transient.",
+        "The React client iterates ordered message parts and can render tool, approval, output, and error states."
+      ]
+    },
+    {
+      "id": "CF-CHAT-EXAMPLE",
+      "publisher": "Cloudflare",
+      "title": "Chat agent example",
+      "url": "https://developers.cloudflare.com/agents/examples/chat-agent/",
+      "last_updated": "2026-06-11",
+      "accessed": "2026-09-11",
+      "claims": [
+        "The official React example maps typed tool parts to reviewed UI and includes client-side tools and explicit approval handling.",
+        "Tool errors and completed outputs are distinct render states."
+      ],
+      "caveat": "This example is a rendering pattern, not a named general-purpose generative UI protocol."
+    },
+    {
+      "id": "CF-CHATGPT-APP-DEMO",
+      "publisher": "Cloudflare",
+      "title": "Build an Interactive ChatGPT App",
+      "url": "https://developers.cloudflare.com/workers/demos/chatgpt-app/",
+      "last_updated": "2026-06-03",
+      "accessed": "2026-09-11",
+      "claims": [
+        "A Worker can expose an MCP tool and ui:// resource whose HTML renders inside ChatGPT.",
+        "The example bundles React into one HTML file, loads it through an ASSETS binding, and deploys with Wrangler.",
+        "The example uses a Durable Object only for its real-time multiplayer game state; a read-only Guth Library card does not inherently require one."
+      ],
+      "caveat": "The prose page still shows an older import in places. The current repository source and migration guide establish that this OpenAI Apps example is presently on the explicit legacy SDK lane."
+    },
+    {
+      "id": "CF-CHESS-SOURCE",
+      "publisher": "Cloudflare",
+      "title": "Cloudflare Agents chess-app Worker source",
+      "url": "https://raw.githubusercontent.com/cloudflare/agents/main/openai-sdk/chess-app/src/index.ts",
+      "last_updated": "repository main observed 2026-09-11",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Current source imports createLegacyMcpHandler from agents/mcp and McpServer from @modelcontextprotocol/sdk.",
+        "It registers a ui:// resource with text/html+skybridge and links the tool through openai/outputTemplate.",
+        "It creates a server per request and reads the bundled HTML through env.ASSETS."
+      ]
+    },
+    {
+      "id": "CF-CHESS-PACKAGES",
+      "publisher": "Cloudflare",
+      "title": "Cloudflare Agents chess-app package manifest",
+      "url": "https://raw.githubusercontent.com/cloudflare/agents/main/openai-sdk/chess-app/package.json",
+      "last_updated": "repository main observed 2026-09-11",
+      "accessed": "2026-09-11",
+      "claims": [
+        "The example pins @modelcontextprotocol/sdk to 1.30.0 and @modelcontextprotocol/server to 2.0.0.",
+        "The example currently uses @cloudflare/vite-plugin ^1.48.0, Vite ^8.1.0, React ^19.2.7, vite-plugin-singlefile ^2.3.3, and Wrangler ^4.115.0.",
+        "The example leaves agents as a wildcard, so Guth should replace the wildcard with a reviewed exact version and commit the lockfile."
+      ]
+    },
+    {
+      "id": "CF-HANDLER-API",
+      "publisher": "Cloudflare",
+      "title": "MCP handler APIs",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/apis/handler-api/",
+      "last_updated": "2026-07-28",
+      "accessed": "2026-09-11",
+      "claims": [
+        "New stateless Workers MCP servers use createMcpHandler from agents/mcp/server with @modelcontextprotocol/server.",
+        "The documented stateless install is agents, @modelcontextprotocol/server@2.0.0, and zod; explicit legacy uses @modelcontextprotocol/sdk@1.30.0.",
+        "The handler creates one server per request, supports explicit Host/Origin allowlists, and states that CORS is not authentication.",
+        "Cross-request business data belongs behind an authenticated application handle in Durable Objects, D1, KV, or R2 rather than an MCP session ID."
+      ]
+    },
+    {
+      "id": "CF-MCP-TRANSPORT",
+      "publisher": "Cloudflare",
+      "title": "MCP transport",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/transport/",
+      "last_updated": "2026-07-27",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Streamable HTTP is the recommended standard transport for new remote MCP servers.",
+        "SSE is deprecated for new servers.",
+        "Internal same-Cloudflare RPC is faster but does not provide external authentication; external OAuth integrations use Streamable HTTP."
+      ]
+    },
+    {
+      "id": "CF-MCP-MIGRATION",
+      "publisher": "Cloudflare",
+      "title": "Migrate to MCP SDK v2",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/migrate-to-mcp-sdk-v2/",
+      "last_updated": "2026-07-28",
+      "accessed": "2026-09-11",
+      "claims": [
+        "McpAgent is deprecated and feature-frozen for new work.",
+        "Current OpenAI Apps examples remain on the SDK v1 output path and should be isolated behind createLegacyMcpHandler until the integration supports v2.",
+        "MCP packages must be updated together with an Agents release known to support the intended protocol revision."
+      ]
+    },
+    {
+      "id": "CF-MCP-AUTH",
+      "publisher": "Cloudflare",
+      "title": "MCP authorization",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/authorization/",
+      "last_updated": "2026-07-27",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Authentication and user-granted authorization are both required for private account MCP access.",
+        "Cloudflare's Workers OAuth Provider can integrate Access, a third-party provider, an existing provider, or application-owned auth.",
+        "Scopes must map to server-side tool permission checks and the raw access token must not be logged or returned."
+      ]
+    },
+    {
+      "id": "CF-CODEMODE",
+      "publisher": "Cloudflare",
+      "title": "Code Mode MCP server patterns",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/codemode/",
+      "last_updated": "2026-06-24",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Model-written Code Mode programs run in an isolated Worker with direct outbound network access blocked by default.",
+        "Generated code reaches external systems only through upstream tools or a host-provided request callback; credentials remain outside generated code.",
+        "Search-and-execute can keep large schemas and intermediate results out of model context, while authorization remains enforced in trusted handlers."
+      ],
+      "caveat": "Code Mode is experimental and is useful for tool orchestration. It is not a reason to execute model-written UI code in the user's rendering process."
+    },
+    {
+      "id": "CF-STATIC-ASSETS",
+      "publisher": "Cloudflare",
+      "title": "Workers Static Assets",
+      "url": "https://developers.cloudflare.com/workers/static-assets/",
+      "last_updated": "2026-07-03",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Worker code and static assets deploy together as one versioned unit.",
+        "Cloudflare handles caching and browser delivery for declared assets."
+      ]
+    },
+    {
+      "id": "CF-ASSETS-BINDING",
+      "publisher": "Cloudflare",
+      "title": "Static Assets configuration and bindings",
+      "url": "https://developers.cloudflare.com/workers/static-assets/binding/",
+      "last_updated": "2026-09-04",
+      "accessed": "2026-09-11",
+      "claims": [
+        "A Worker can access one configured static asset collection through env.ASSETS.fetch().",
+        "The assets directory is typically dist, build, or public.",
+        "run_worker_first controls whether asset requests invoke Worker code first."
+      ]
+    },
+    {
+      "id": "CF-LOCAL-DEV",
+      "publisher": "Cloudflare",
+      "title": "Workers local development",
+      "url": "https://developers.cloudflare.com/workers/local-development/",
+      "last_updated": "2026-08-20",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Wrangler dev and the Cloudflare Vite plugin both use Miniflare and workerd for local execution.",
+        "Bindings are local simulations by default; remote bindings must be explicit and are unnecessary for the first read-only fixture slice."
+      ]
+    },
+    {
+      "id": "CF-WORKERS-LIMITS",
+      "publisher": "Cloudflare",
+      "title": "Workers platform limits",
+      "url": "https://developers.cloudflare.com/workers/platform/limits/",
+      "last_updated": "2026-09-05",
+      "accessed": "2026-09-11",
+      "claims": [
+        "The current per-isolate memory limit is 128 MB and the individual static asset limit is 25 MiB.",
+        "The current Free plan allows 20,000 static asset files per Worker version and the Paid plan allows 100,000.",
+        "Limits are time-sensitive and require refresh before capacity decisions."
+      ]
+    },
+    {
+      "id": "CF-AGENTS-NPM",
+      "publisher": "Cloudflare via npm",
+      "title": "agents package",
+      "url": "https://www.npmjs.com/package/agents",
+      "last_updated": "registry observed 2026-09-11",
+      "accessed": "2026-09-11",
+      "claims": [
+        "The published agents version observed during research was 0.22.0."
+      ],
+      "caveat": "Package versions change. Re-resolve the exact supported set, install it into a clean branch, and commit the lockfile before implementation."
+    },
+    {
+      "id": "MCP-APPS-OVERVIEW",
+      "publisher": "Model Context Protocol",
+      "title": "MCP Apps overview",
+      "url": "https://modelcontextprotocol.io/extensions/apps/overview",
+      "last_updated": "current extension docs accessed 2026-09-11",
+      "accessed": "2026-09-11",
+      "claims": [
+        "MCP Apps links a tool to a predeclared ui:// HTML resource and renders it in a host-controlled sandboxed iframe.",
+        "Tool content and structuredContent can support text fallback and UI-specific data separately.",
+        "Host support varies; UI is a progressive enhancement rather than a universal MCP guarantee."
+      ]
+    },
+    {
+      "id": "MCP-APPS-API",
+      "publisher": "Model Context Protocol",
+      "title": "MCP Apps API overview",
+      "url": "https://apps.extensions.modelcontextprotocol.io/api/documents/overview.html",
+      "last_updated": "@modelcontextprotocol/ext-apps documentation observed as 1.1.2",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Modern MCP Apps uses _meta.ui.resourceUri and structuredContent for UI data.",
+        "App-only tools can be excluded from model context by setting visibility to app only.",
+        "Hosts provide theme, locale, timezone, dimensions, platform, and display mode context."
+      ]
+    },
+    {
+      "id": "MCP-APPS-CSP",
+      "publisher": "Model Context Protocol",
+      "title": "MCP Apps CSP and CORS",
+      "url": "https://apps.extensions.modelcontextprotocol.io/api/documents/csp-and-cors.html",
+      "last_updated": "current extension docs accessed 2026-09-11",
+      "accessed": "2026-09-11",
+      "claims": [
+        "MCP App HTML runs in a sandboxed iframe without a same-origin server.",
+        "All network and resource origins must be declared in UI resource CSP metadata; localhost must be declared during development when used.",
+        "Stable app origins and CORS rules are host-specific."
+      ]
+    },
+    {
+      "id": "MCP-OPENAI-MIGRATION",
+      "publisher": "Model Context Protocol",
+      "title": "Migrate OpenAI App to MCP Apps",
+      "url": "https://apps.extensions.modelcontextprotocol.io/api/documents/Migrate_OpenAI_App.html",
+      "last_updated": "@modelcontextprotocol/ext-apps 1.1.2",
+      "accessed": "2026-09-11",
+      "claims": [
+        "OpenAI outputTemplate maps conceptually to MCP Apps ui.resourceUri.",
+        "OpenAI text/html+skybridge maps to the MCP Apps text/html;profile=mcp-app resource MIME type.",
+        "OpenAI and standard MCP Apps metadata and capability support are similar but not identical, so host adapters need an explicit compatibility matrix."
+      ]
+    },
+    {
+      "id": "CF-AGENT-LEE",
+      "publisher": "Cloudflare",
+      "title": "Agent Lee adds Write Operations and Generative UI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-04-15-agentlee-writeops-genui/",
+      "last_updated": "2026-04-15",
+      "accessed": "2026-09-11",
+      "claims": [
+        "Cloudflare calls inline charts and structured account-data visualizations in Agent Lee generative UI.",
+        "Cloudflare states that Agent Lee write operations require explicit user approval enforced at the infrastructure layer."
+      ],
+      "caveat": "This is a product example, not a reusable SDK contract or source implementation."
+    },
+    {
+      "id": "A2UI",
+      "publisher": "Google",
+      "title": "A2UI",
+      "url": "https://github.com/google/A2UI",
+      "last_updated": "repository observed 2026-09-11",
+      "accessed": "2026-09-11",
+      "claims": [
+        "A2UI is a declarative JSON format that lets clients render with their own native component libraries.",
+        "The project identifies its current status as early-stage public preview v0.8 and warns that it will change."
+      ],
+      "caveat": "No current Cloudflare documentation or Cloudflare Agents example for A2UI was found in the official docs/repository searches used for this research. Treat it as an alternate external protocol, not a Cloudflare-supported dependency."
+    }
+  ],
+  "negative_findings": [
+    {
+      "claim": "No official Cloudflare Agents/Workers documentation or Cloudflare-owned example for json-render was found in the current searches.",
+      "scope": "developers.cloudflare.com and github.com/cloudflare searches performed 2026-09-11",
+      "interpretation": "This is a bounded search result, not proof that no experimental branch or future document exists."
+    },
+    {
+      "claim": "No official Cloudflare Agents/Workers documentation or Cloudflare-owned example for A2UI was found in the current searches.",
+      "scope": "developers.cloudflare.com and github.com/cloudflare searches performed 2026-09-11",
+      "interpretation": "A2UI exists as an external Google public-preview project."
+    }
+  ],
+  "local_specialist_evidence": {
+    "existing_pack_id": "candidate-cloudflare-lead-20260907-v1",
+    "state": "CANDIDATE",
+    "owner": "agent://guth/tilly",
+    "spec_path": "Owner-local, not shipped",
+    "skill_path": "~/.codex/skills/guth-cloudflare-lead/SKILL.md",
+    "packaged_skill_path": "../../../guth-cloudflare-lead/SKILL.md",
+    "evidence_observed": "The exact saved pack exists and was reused as the parent boundary. The focused generative-UI addendum remains CANDIDATE and creates no identity or authority."
+  }
+}

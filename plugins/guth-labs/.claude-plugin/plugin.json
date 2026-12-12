@@ -1,0 +1,18 @@
+{
+  "name": "guth-labs",
+  "version": "0.6.3",
+  "displayName": "Guth Labs",
+  "description": "Guth Labs instruments, experiments, research logging, LoRA, and local models.",
+  "author": {
+    "name": "Guth Labs",
+    "url": "https://guthlabs.ai"
+  },
+  "homepage": "https://guthlabs.ai",
+  "privacyPolicyUrl": "https://guthlabs.ai/docs/privacy-and-security/",
+  "repository": "https://github.com/guthlabs/guth-plugins",
+  "license": "MIT",
+  "keywords": [
+    "guth",
+    "labs"
+  ]
+}

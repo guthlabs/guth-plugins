@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "guth-account-shared": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/shared-account/server.py"
+      ],
+      "cwd": "${PLUGIN_ROOT}"
+    },
+    "guth-fleet": {
+      "type": "http",
+      "url": "https://fleet-mcp.guthlabs.ai/mcp"
+    }
+  }
+}

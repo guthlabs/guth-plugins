@@ -1,0 +1,25 @@
+{
+  "schema": "guth.interop-sources.v0.1",
+  "captured_at": "2026-09-11",
+  "scope": "Bounded interop research; local sources were read from the named paths only. Web sources are current documentation observations, not deployed Guth evidence.",
+  "local": [
+    {"path":"$GUTH_ROOT/Projects/Guth Platform/2026-09-11-design-unification/GUTH_DESKTOP.md","sha256":"780A47BABB6DDEE24B2683EAA362701948CB658728A56FE7942D7578938544DD","claim_use":"Desktop/chat-first design, local/cloud boundary, browser work-surface language."},
+    {"path":"$GUTH_ROOT/Projects/Guth Platform/2026-09-11-hosted-plugin/WORKPLAN.md","sha256":"1A71DE181FF01799F433B335F082EA75FEAFC068910451BA17BC0B9484707190","claim_use":"Hosted MCP plus typed interactive Library/agent-draft proof."},
+    {"path":"~/Guth/Agents/Tim/CURRENT_WORK.md","sha256":"23DCC1B3F9C0B7CB51E34E05C97B35FF9C584DBB51DA6D55CEC6206CA952B2F3","claim_use":"Tim owns native integration; no source takeover."},
+    {"path":"~/Guth/Agents/Tim/WORKING_NOTEBOOK.md","sha256":"966E4D02DF7D3F42A9F7C525CBC115F0E47271C1436443D562659638DCF379B2","claim_use":"Current snippets/quick-access-bubbles/full-sheets behavior."},
+    {"path":"~/Guth/System/Contracts/AgentDocs/v0_1/AGENTDOC_UNIVERSAL_ENVELOPE_V0_1.json","sha256":"8F025E6740629B514E9A97B4B6EFCC5FE1B2EB42D91CFFD9E0744DD370B8AA34","claim_use":"Typed payload, authority, revision, rendering projection and receipt boundary."},
+    {"path":"~/Guth/System/Contracts/AgentDocs/v0_1/AGENTDOC_CORE_FORM_SCHEMAS_V0_1.json","sha256":"922C7B7B9F16F33D90E89617B5948DA5C0FC310E5EE180AC9A02DEF8F6A6081E","claim_use":"Visibility, sensitivity, authority, effect-gate, specialist and field-guide semantics."},
+    {"path":"~/Guth/System/Contracts/AgentDocs/v0_1/AGENTDOC_FORM_REGISTRY_AND_INDEX_PIPELINE_V0_1.json","sha256":"72B63B4910D2EDB09D3EC152BA9A6D10310E18455A6C1EDE1C2F10360382C82F","claim_use":"Revision, typed indexing, eligibility and retrieval boundaries."}
+  ],
+  "official_web": [
+    {"url":"https://modelcontextprotocol.io/extensions/apps/overview","publisher":"Model Context Protocol","claim_use":"Tool/UI resource pattern, sandbox, JSON-RPC bridge, optional host support."},
+    {"url":"https://modelcontextprotocol.io/seps/1865-mcp-apps-interactive-user-interfaces-for-mcp","publisher":"Model Context Protocol","claim_use":"Final extension status, HTML MVP, capability negotiation, predeclared ui resources."},
+    {"url":"https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/","publisher":"Model Context Protocol","claim_use":"Official launch and documented ChatGPT/Claude client support statement."},
+    {"url":"https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude","publisher":"Anthropic","claim_use":"Claude interactive connector surfaces and availability."},
+    {"url":"https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp","publisher":"Anthropic","claim_use":"Remote versus local MCP reachability, OAuth and connector controls."},
+    {"url":"https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy","publisher":"Anthropic","claim_use":"Tool honesty, context minimization, error and remote-server expectations."},
+    {"url":"https://developer.apple.com/documentation/webkit/wkwebview/","publisher":"Apple","claim_use":"Embedded web content in a native app and navigation/configuration ownership."},
+    {"url":"https://developer.apple.com/documentation/widgetkit/adding-interactivity-to-widgets-and-live-activities","publisher":"Apple","claim_use":"App Intent based widget/Live Activity actions and app/extension target behavior."}
+  ],
+  "negative_observation": "No formal portable Guth snippet/component registry or accessible source-level SwiftUI snippet contract was found in the bounded ~/Guth/Agents/Tim and ~/Guth/System/Contracts paths. This is an inventory result, not evidence that no such contract exists elsewhere."
+}

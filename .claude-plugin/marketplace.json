@@ -1,0 +1,25 @@
+{
+  "name": "guth",
+  "description": "Guth Labs plugins for Claude Code: Guth Fleet, Guth Engineering and Guth Labs (0.6.3).",
+  "owner": {
+    "name": "Guth Labs",
+    "url": "https://guthlabs.ai"
+  },
+  "plugins": [
+    {
+      "name": "guth-fleet",
+      "source": "./plugins/guth-fleet",
+      "description": "Guth account, agent cards, Notebook, handoff, delegation, Courier, FleetMail, and approvals."
+    },
+    {
+      "name": "guth-engineering",
+      "source": "./plugins/guth-engineering",
+      "description": "Guth code, Cloudflare, GitHub, Apple app building, security, and deployment engineering."
+    },
+    {
+      "name": "guth-labs",
+      "source": "./plugins/guth-labs",
+      "description": "Guth Labs instruments, experiments, research logging, LoRA, and local models."
+    }
+  ]
+}
