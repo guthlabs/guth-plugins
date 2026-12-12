@@ -22,6 +22,9 @@
     "websiteURL": "https://guthlabs.ai",
     "privacyPolicyURL": "https://guthlabs.ai/docs/privacy-and-security/",
     "termsOfServiceURL": "https://guthlabs.ai/terms",
-    "brandColor": "#153C29"
+    "brandColor": "#153C29",
+    "composerIcon": "./assets/guth-mark-ink.png",
+    "logo": "./assets/guth-app-icon-light-cream-black-v4.png",
+    "logoDark": "./assets/guth-app-icon-dark-green-black-v3.png"
   }
 }
